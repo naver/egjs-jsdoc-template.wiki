@@ -3,6 +3,7 @@
 ### 개요
 관련 모듈이나 컴포넌트를 명시한 그룹 단위로 묶어서 보여주는 기능
 
+![그룹핑 기능](https://cloud.githubusercontent.com/assets/3255471/16441767/8049a6de-3e08-11e6-9c2a-39d84449cd16.png)
 
 ### 사용법
 JSDOC 주석 중 **class 정의부**나 **namespace 정의부**에 group 태그를 사용하여 "그룹이름"을 명시한다.
@@ -57,7 +58,7 @@ namespace 의 함수 (eg. Function.prototype.bind) 에 group 을 지정하지 �
 예제 코드와 예제 결과를 웹 브라우저에서 바로 보고 확인할 수 있는 도구로 Codepen 을 도입함에 따라 Codepen 의 예제를 jsdoc 문서에 바로 embed 할 수 있는 기능을 제공한다.
 이를 통해 관련 예제들을 문서에서 한번에 확인할 수 있는 편의를 제공한다.
 
-![스크린샷 2015-05-07 오전 10.35.18.png](/files/47674)
+![코드펜 삽입](https://cloud.githubusercontent.com/assets/3255471/16441781/94c79314-3e08-11e6-8622-e7749faf1209.png)
 
 #### 주요 기능
  * codepen 코드 삽입 (클래스, 메소드, 네임스페이스 각각 1개까지 지정 가능, 메소드가 10개이면 10개 지정 가능)
@@ -86,18 +87,27 @@ collectionId 에는 codepen 컬렉션 URL (eg. http://codepen.io/collection/Arxy
 ```
 
 
-## 4. @hook 태그 추가
+## 4. hooks 카테고리 추가
 ### 개요
 cssHooks(css) 및 transform(animate) 관련 hook 이 추가됨에 따라 jQuery Extentions 내 hook 에 대한 필요성으로 태그를 제공한다.
 
 ### 사용법
+다음과 같이 주석에 @hook 태그를 추가한다.
+
+```html
+/**
+ * Apply css prefix cssHooks
+ * 
+ * @name jQuery#cssPrefix
+ * @hook
+ */
+```
 JSDOC 주석 중 @hook 이라는 태그를 추가함에 jQuery Extentions 에 hook 카테고리로 적용된다.
-자세한 내용은 아래 캡쳐된 내용을 참고한다.
-![423409671923.png](/files/50367)
+
 
 ### 결과
 위 태그 추가를 통해 다음과 같은 결과를 확인할 수 있다.
-![1027695735199.png](/files/50370)
+![hook 카테고리 적용](https://cloud.githubusercontent.com/assets/3255471/16441728/17a3b7e6-3e08-11e6-8bfe-0a9f496b1ef9.png)
 
 
 
