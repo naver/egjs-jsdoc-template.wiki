@@ -1,9 +1,15 @@
 ## 1.Grouping
 
+### 관련 태그
+@group
+
 ### 개요
 관련 모듈이나 컴포넌트를 명시한 그룹 단위로 묶어서 보여주는 기능
 
+그림. Polyfill 과 EvergreenJs 그룹으로 그루핑한 화면
+
 ![그룹핑 기능](https://cloud.githubusercontent.com/assets/3255471/16441767/8049a6de-3e08-11e6-9c2a-39d84449cd16.png)
+
 
 ### 사용법
 JSDOC 주석 중 **class 정의부**나 **namespace 정의부**에 group 태그를 사용하여 "그룹이름"을 명시한다.
@@ -35,13 +41,21 @@ Function Polyfill 에 그룹을 지정한 예
  */
 ```
 ### 주의사항
-** Class 컴포넌트가 아닌 경우 namespace 지정 영역에 group 이름을 지정한다. **
+**Class 컴포넌트가 아닌 경우 namespace 지정 영역에 group 이름을 지정한다.**
+
 namespace 의 함수 (eg. Function.prototype.bind) 에 group 을 지정하지 않도록 주의한다.
 
 ### TODO
 1. 지정된 그룹이 없는 경우 group 표기를 하지 않는다.
 
 ## 2. 파라미터 한글 표기
+
+### 관련 태그
+
+```
+<ko>...</ko>
+```
+
 ### 개요
 주석 작성 시 영문 작성을 기본으로 하였기 때문에 한글 표기를 위한 방안이다.
 
@@ -54,6 +68,10 @@ namespace 의 함수 (eg. Function.prototype.bind) 에 group 을 지정하지 �
 ```
 
 ## 3. Codepen 코드 삽입
+
+### 관련 태그
+@codepen
+
 ### 개요
 예제 코드와 예제 결과를 웹 브라우저에서 바로 보고 확인할 수 있는 도구로 Codepen 을 도입함에 따라 Codepen 의 예제를 jsdoc 문서에 바로 embed 할 수 있는 기능을 제공한다.
 이를 통해 관련 예제들을 문서에서 한번에 확인할 수 있는 편의를 제공한다.
@@ -88,6 +106,10 @@ collectionId 에는 codepen 컬렉션 URL (eg. http://codepen.io/collection/Arxy
 
 
 ## 4. hooks 카테고리 추가
+
+### 관련 태그
+@hook
+
 ### 개요
 cssHooks(css) 및 transform(animate) 관련 hook 이 추가됨에 따라 jQuery Extentions 내 hook 에 대한 필요성으로 태그를 제공한다.
 
@@ -107,6 +129,7 @@ JSDOC 주석 중 @hook 이라는 태그를 추가함에 jQuery Extentions 에 ho
 
 ### 결과
 위 태그 추가를 통해 다음과 같은 결과를 확인할 수 있다.
+
 ![hook 카테고리 적용](https://cloud.githubusercontent.com/assets/3255471/16441728/17a3b7e6-3e08-11e6-8bfe-0a9f496b1ef9.png)
 
 
